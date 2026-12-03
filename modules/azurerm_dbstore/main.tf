@@ -5,8 +5,8 @@ resource "azurerm_mssql_server" "threetier-dbserver" {
   resource_group_name          = each.value.resource_group_name
   location                     = each.value.sql_server_location
   version                      = "12.0"
-  administrator_login          = "ankitadmin"
-  administrator_login_password = "Password@123#"
+  administrator_login          = "admin"
+  administrator_login_password = "*******"
   minimum_tls_version          = "1.2"
 }
 
